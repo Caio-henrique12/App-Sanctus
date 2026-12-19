@@ -4,6 +4,10 @@ Aplicativo católico pessoal criado pelo **Caio** para acompanhar a vida de ora�
 
 > **Agora o Sanctus também é um site de código aberto!** Reconstruído em HTML/CSS/JavaScript puro, com a mesma estética e interface do aplicativo original (temas Preto/Branco, Playfair Display, banner com santo e balão de fala, 6 abas). Qualquer pessoa pode acessar, usar e contribuir.
 
+## 🌐 Acesse o site
+
+**[app-sanctus.vercel.app](https://app-sanctus.vercel.app)** — o Sanctus publicado e aberto para todo mundo, direto no navegador.
+
 ## ✨ Funcionalidades
 
 - **🕊️ Santos** — 11 santos com imagem e GIF próprios, história completa, citação, dia da festa, padroado e 5 dicas para uma vida santa:
