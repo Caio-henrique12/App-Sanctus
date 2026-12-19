@@ -1,0 +1,27 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+.next/
+
+# Ambiente e segredos (nunca versionar)
+.env
+.env.*
+*.key
+*.pem
+credentials*
+
+# Dados pessoais / banco local do app
+*.db
+*.sqlite
+*.sqlite3
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs e temporários
+*.log
+tmp/
