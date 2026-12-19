@@ -2,7 +2,7 @@
 
 Aplicativo católico pessoal criado pelo **Caio** para acompanhar a vida de oração no dia a dia: santos que dão dicas para uma vida santa, Bíblia completa, orações, liturgia diária, novenas e metas de oração.
 
-> O Sanctus roda como um espaço (app web com servidor e dados salvos) dentro do Muse. Este repositório guarda a documentação do projeto, os dados dos santos e os assets (imagens e GIFs) usados no aplicativo.
+> **Agora o Sanctus também é um site de código aberto!** Reconstruído em HTML/CSS/JavaScript puro, com a mesma estética e interface do aplicativo original (temas Preto/Branco, Playfair Display, banner com santo e balão de fala, 6 abas). Qualquer pessoa pode acessar, usar e contribuir.
 
 ## ✨ Funcionalidades
 
@@ -32,6 +32,10 @@ Detalhes da arquitetura e das ações do servidor em [`docs/arquitetura.md`](doc
 
 ```
 Sanctus/
+├── index.html           # o site (página única)
+├── css/style.css        # temas Preto/Branco, fiéis ao app original
+├── js/app.js            # telas e lógica (localStorage)
+├── js/data.js           # santos, orações, mistérios, novenas, livros
 ├── README.md            # este arquivo
 ├── data/
 │   └── santos.json      # dados dos 11 santos (nome, festa, padroado, citação)
@@ -43,9 +47,31 @@ Sanctus/
         └── gifs/        # GIFs animados dos santos
 ```
 
-## ▶️ Como usar
+## ▶️ Como usar o site
 
-O aplicativo em si roda no Muse (espaço **Sanctus**), onde ficam salvos o progresso de oração, intenções, diário e marcações na Bíblia. Este repositório é o registro público do projeto: documentação, dados e assets.
+É um site estático, sem build: basta servir a pasta.
+
+```bash
+python3 -m http.server 8000
+# abra http://localhost:8000
+```
+
+Ou publique de graça:
+
+- **Vercel**: importe este repositório (framework: Other / estático) e faça deploy.
+- **GitHub Pages**: Settings → Pages → Branch `main` → pasta raiz.
+
+No site, cada visitante tem os próprios dados (nome, streak, intenções, novenas, santo escolhido, tema) salvos no `localStorage` do navegador — nada vai para servidor.
+
+### O que a versão web tem
+
+- Início com banner, santo do dia/escolhido e balão de fala, progresso e ofensiva (streak)
+- Descobrir: orações principais, Santo Rosário com os 20 mistérios e novenas de 9 dias
+- Bíblia: os 73 livros (o texto completo da tradução Ave-Maria não está incluído por direitos da tradução)
+- Igreja: liturgia do dia (API pública), os 11 santos com GIF/imagem e intenções de oração
+- Escolha seu Santo e perfil (Eu) com tema Preto/Branco
+
+O aplicativo original continua rodando no Muse (espaço **Sanctus**), com diário espiritual, exame de consciência, plano de leitura e marca-texto na Bíblia.
 
 ## 🙏 Créditos
 
