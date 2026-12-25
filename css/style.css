@@ -10,7 +10,7 @@ h2{font-size:22px;font-weight:600;margin:28px 0 12px}
 .sub{color:var(--dim);margin-bottom:22px;line-height:1.5;font-size:15px}
 #splash{position:fixed;inset:0;background:var(--bg);z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .7s}
 #splash.sai{opacity:0;pointer-events:none}
-.splash-marca{font-size:110px;filter:drop-shadow(0 14px 28px rgba(23,14,46,.35))}
+.splash-mao{height:240px;width:auto;filter:drop-shadow(0 14px 28px rgba(23,14,46,.35))}
 .splash-nome{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:600;letter-spacing:.04em}
 #abas{position:fixed;bottom:0;left:0;right:0;z-index:40;background:var(--surface);border-top:1px solid var(--border);display:flex;padding-bottom:env(safe-area-inset-bottom)}
 #abas button{flex:1;background:none;border:none;color:var(--dim);font-family:inherit;font-size:11px;font-weight:600;padding:10px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;line-height:1.15}
@@ -18,11 +18,12 @@ h2{font-size:22px;font-weight:600;margin:28px 0 12px}
 #abas svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #abas button.ativo{color:var(--accent)}
 #abas button.ativo svg{stroke-width:2.4}
-.banner{margin:-16px -16px 28px;min-height:330px;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:20px 16px;background:linear-gradient(180deg,#2b1a5e 0%,#5a3d99 45%,#c98a2d 100%);overflow:hidden}
+.banner{margin:-16px -16px 28px;min-height:330px;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:20px 16px;background:url('../assets/banner.jpg') center/cover no-repeat;overflow:hidden}
 .banner::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(16,10,40,.85),rgba(16,10,40,.10) 62%)}
 .banner>*{position:relative;z-index:1}
 .banner-topo{display:flex;justify-content:space-between;align-items:center;color:#fff}
-.banner-marca{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.banner-marca{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.banner-icone{width:40px;height:40px;border-radius:12px;object-fit:cover}
 .tema-btn{width:40px;height:40px;border-radius:50%;border:none;background:rgba(20,12,40,.45);backdrop-filter:blur(6px);color:#fff;font-size:18px;cursor:pointer}
 .banner-data{color:rgba(255,255,255,.85);font-size:14px}
 .banner h1{color:#fff;font-size:32px;margin:4px 0 16px}
@@ -37,13 +38,13 @@ h2{font-size:22px;font-weight:600;margin:28px 0 12px}
 .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .grade2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .cartao{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:16px;cursor:pointer}
-.cartao img{width:100%;height:150px;object-fit:cover;object-position:top;border-radius:16px;background:#fff}
+.cartao img{width:100%;height:150px;object-fit:cover;object-position:top;border-radius:16px}
 .cartao h3{font-size:17px;font-weight:600;margin:12px 0 4px}
 .cartao p{color:var(--dim);font-size:13px;line-height:1.45}
 .cartao.sel{outline:3px solid var(--accent)}
 .lista{display:flex;flex-direction:column;gap:12px}
 .linha{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:16px;cursor:pointer;text-align:left;color:var(--text);font-family:inherit;width:100%}
-.linha img{width:64px;height:64px;border-radius:16px;object-fit:cover;background:#fff}
+.linha img{width:64px;height:64px;border-radius:16px;object-fit:cover}
 .linha h3{font-size:18px;font-weight:600}
 .linha p{color:var(--dim);font-size:14px;line-height:1.45}
 .linha .play{margin-left:auto;flex:none;width:56px;height:56px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
@@ -56,7 +57,7 @@ h2{font-size:22px;font-weight:600;margin:28px 0 12px}
 .botao:active{transform:scale(.97)}
 .texto{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:20px;line-height:1.8;white-space:pre-line;font-size:16px}
 .eyebrow{color:var(--accent);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
-.detalhe img.hero{width:100%;max-width:380px;display:block;margin:0 auto;border-radius:24px;background:#fff;object-fit:contain}
+.detalhe img.hero{width:100%;max-width:380px;display:block;margin:0 auto;border-radius:24px;object-fit:contain}
 .info{line-height:1.7;margin-top:18px}.info b{color:var(--accent)}
 input,textarea{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:16px;padding:12px 14px;font-family:inherit;font-size:16px;margin:6px 0 14px}
 label{color:var(--dim);font-size:14px}
@@ -71,3 +72,11 @@ label{color:var(--dim);font-size:14px}
 .avatar{width:72px;height:72px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-size:30px;font-weight:700}
 a{color:var(--accent)}
 @media(min-width:640px){.banner{min-height:360px}}
+
+@keyframes splash-in{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+#splash .splash-mao,#splash .splash-nome{animation:splash-in .9s ease-out both}
+@keyframes halo{0%,100%{opacity:.55}50%{opacity:1}}
+.santo-linha img{border-radius:50%;background:radial-gradient(circle,rgba(217,164,65,.35) 0%,rgba(217,164,65,0) 70%);animation:halo 7s ease-in-out infinite}
+@keyframes rise-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+main>*{animation:rise-in .4s ease-out both}
+@media(prefers-reduced-motion:reduce){#splash .splash-mao,#splash .splash-nome,.santo-linha img,main>*{animation:none}}

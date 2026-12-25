@@ -1,11 +1,11 @@
 const app=document.getElementById('app');
-if(localStorage.getItem('sanctus_tema')==='branco')document.body.classList.add('branco');
+const temaSalvo=localStorage.getItem('sanctus_tema');if(temaSalvo==='branco'||(!temaSalvo&&matchMedia('(prefers-color-scheme: light)').matches))document.body.classList.add('branco');
 setTimeout(()=>document.getElementById('splash').classList.add('sai'),2100);
 setTimeout(()=>document.getElementById('splash').remove(),2800);
 function alternarTema(){const b=document.body.classList.toggle('branco');localStorage.setItem('sanctus_tema',b?'branco':'preto')}
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('sanctus_'+k))??d}catch(e){return d}},set(k,v){localStorage.setItem('sanctus_'+k,JSON.stringify(v))}};
 const hoje=()=>new Date().toISOString().slice(0,10);
-function santoDoDia(){const esc=store.get('santoEscolhido',null);if(esc){const s=SANTOS.find(x=>x.id===esc);if(s&&Math.random()<0.6)return s}const d=new Date();return SANTOS[(d.getFullYear()*372+(d.getMonth()+1)*31+d.getDate())%SANTOS.length]}
+function santoDoDia(){const esc=store.get('santoEscolhido',null);if(esc){const s=SANTOS.find(x=>x.id===esc);if(s&&Math.random()<0.5)return s}return SANTOS[Math.floor(Math.random()*SANTOS.length)]}
 function streak(){const dias=store.get('diasRezados',[]);let n=0;const d=new Date();if(!dias.includes(hoje()))d.setDate(d.getDate()-1);while(dias.includes(d.toISOString().slice(0,10))){n++;d.setDate(d.getDate()-1)}return n}
 function rezouHoje(){return store.get('diasRezados',[]).includes(hoje())}
 function marcarRezei(){const dias=store.get('diasRezados',[]);if(!dias.includes(hoje())){dias.push(hoje());store.set('diasRezados',dias)}render('inicio')}
@@ -15,7 +15,7 @@ function telaInicio(){
  const s=santoDoDia();const nome=store.get('nome','');
  const data=new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
  app.innerHTML=`<div class="banner">
-  <div class="banner-topo"><div class="banner-marca">✝️ Sanctus</div><button class="tema-btn" onclick="alternarTema()" title="Tema Preto/Branco">☀️</button></div>
+  <div class="banner-topo"><div class="banner-marca"><img class="banner-icone" src="assets/sanctus-icon.webp" alt="">Sanctus</div><button class="tema-btn" onclick="alternarTema()" title="Tema Preto/Branco">☀️</button></div>
   <div><p class="banner-data">${data[0].toUpperCase()+data.slice(1)}</p>
   <h1>Bem-vindo de volta${nome?', '+esc(nome):''}</h1>
   <div class="santo-linha"><img src="${s.gif}" alt="${esc(s.nome)}" onclick="verSanto('${s.id}')">
