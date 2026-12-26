@@ -82,7 +82,7 @@ function telaEscolha(){
  <p class="sub">Escolha o santo que vai te acompanhar de perto. Ele passa a aparecer com mais frequência no banner da tela inicial, sempre com uma frase dele para o seu dia.</p>
  <p class="sub">${escId?'Seu santo: <b>'+esc(SANTOS.find(s=>s.id===escId).nome)+'</b> — ele é o destaque do banner. Toque em outro santo para trocar.':'Nenhum santo escolhido: todos aparecem no banner por igual.'}</p>
  <div class="grade2">${SANTOS.map(c=>`<div class="cartao ${escId===c.id?'sel':''}" onclick="escolherSanto('${c.id}')"><img src="${c.gif}" alt="${esc(c.nome)}"><h3>${esc(c.nome)}${escId===c.id?' <span class="badge">✓ Seu santo</span>':''}</h3><p>${esc(c.titulo)}<br>Festa: ${esc(c.festa)}</p></div>`).join('')}
- <div class="cartao ${!escId?'sel':''}" onclick="escolherSanto(null)"><div style="height:150px;display:flex;align-items:center;justify-content:center;color:var(--dim)">${ic('embaralhar','ic-grande')}</div><h3>Todos por igual</h3><p>Sem santo fixo: os 11 se revezam no banner com a mesma frequência.</p></div></div>
+ <div class="cartao ${!escId?'sel':''}" onclick="escolherSanto(null)"><div style="height:150px;display:flex;align-items:center;justify-content:center;color:var(--dim)">${ic('embaralhar','ic-grande')}</div><h3>Todos por igual</h3><p>Sem santo fixo: os 13 se revezam no banner com a mesma frequência.</p></div></div>
  <p class="sub" style="text-align:center;margin-top:20px">A escolha fica salva e vale para as próximas visitas. Para conhecer a história de cada santo, abra a aba Igreja.</p>`;
 }
 function telaEu(){
@@ -101,7 +101,7 @@ function telaEu(){
  <button class="botao" onclick="salvarNome();render('eu')">Salvar</button>`;
 }
 function telaSantos(){
- app.innerHTML=`<h1>Santos</h1><p class="sub">Os 11 santos do Sanctus, com imagem, GIF, festa, padroado e citação.</p>
+ app.innerHTML=`<h1>Santos</h1><p class="sub">Os 13 santos do Sanctus, com imagem, GIF, festa, padroado e citação.</p>
  <div class="grade">${SANTOS.map(c=>`<div class="cartao" onclick="verSanto('${c.id}')"><img src="${c.img}" alt="${esc(c.nome)}"><h3>${esc(c.nome)}</h3><p>${esc(c.titulo)}<br>${ic('calendario','ic-mini')} ${esc(c.festa)}</p></div>`).join('')}</div>`;
 }
 function verSanto(id){
@@ -112,7 +112,10 @@ function verSanto(id){
  <p><b>Festa:</b> ${esc(s.festa)}</p><p><b>Padroado:</b> ${esc(s.padroado)}</p>
  <blockquote style="font-style:italic;margin:18px 0">“${esc(s.citacao)}”<br><small>— ${esc(s.citacaoFonte)}</small></blockquote>
  <button class="botao" onclick="escolherSanto('${s.id}')">${escId===s.id?'É o meu santo':'Escolha seu Santo'}</button>
- </div></div>`;
+ </div></div>
+ ${s.historia?`<h2>História</h2><div class="texto">${esc(s.historia)}</div>`:''}
+ ${s.dicas?`<h2>Dicas para uma vida santa</h2><div class="texto"><ol>${s.dicas.map(d=>`<li>${esc(d)}</li>`).join('')}</ol></div>`:''}
+ ${s.oracao?`<h2>Oração</h2><div class="texto">${esc(s.oracao)}</div>`:''}`;
  window.scrollTo(0,0);
 }
 function escolherSanto(id){store.set('santoEscolhido',id);telaEscolha()}

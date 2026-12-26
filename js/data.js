@@ -119,6 +119,34 @@ const SANTOS=[
   "titulo": "Mãe das Américas — a Virgem do Tepeyac",
   "gif": "assets/santos/gifs/Nossa_Senhora_de_Guadalupe.gif",
   "img": "assets/santos/imagens/Nossa_Senhora_de_Guadalupe.png"
+ },
+ {
+  "citacao": "São Joaquim, pai da Mãe de Deus, rogai por nós.",
+  "citacaoFonte": "Invocação da devoção popular aos pais de Nossa Senhora",
+  "festa": "26 de julho (memória obrigatória, junto com Santa Ana)",
+  "id": "joaquim",
+  "nome": "São Joaquim",
+  "padroado": "Avós, pais, casais, famílias e todos os que esperam em Deus com paciência",
+  "titulo": "Pai de Nossa Senhora e avô de Jesus",
+  "gif": "assets/santos/gifs/Sao_Joaquim.gif",
+  "img": "assets/santos/imagens/Sao_Joaquim.png",
+  "historia": "São Joaquim é, segundo a antiga tradição da Igreja, o pai da Virgem Maria e, portanto, avô de Jesus. Os Evangelhos não dizem o nome dos pais de Maria: o que sabemos de Joaquim vem de textos cristãos antigos que não fazem parte da Bíblia, sobretudo o Protoevangelho de Tiago (século II), e da tradição que nasceu deles. O Martirológio Romano resume com honestidade: os nomes de Joaquim e Ana «foram conservados por uma antiga tradição cristã».\n\nSegundo esse relato, Joaquim era um homem justo e generoso, que dividia seus bens com os pobres e com as ofertas do Templo. Já idoso e sem filhos — o que na época era visto como falta da bênção de Deus —, teve a oferta recusada no Templo e retirou-se entristecido para o deserto, em jejum e oração. Deus ouviu a sua súplica: um anjo anunciou a ele e a Ana que teriam uma filha, e o casal se reencontrou com alegria. Nasceu Maria, que eles consagraram a Deus e educaram na fé. Por isso a Igreja celebra Joaquim e Ana juntos em 26 de julho, como modelo de avós e da fé que se transmite de geração em geração; no Brasil, a data é também o Dia dos Avós.",
+  "dicas": ["Espere em Deus sem desistir: Joaquim rezou por anos antes de ver a promessa se cumprir.","Seja generoso com o que tem: ele dividia seus bens com os pobres e com o Templo.","Na tristeza, busque Deus em vez de se fechar: o deserto virou lugar de encontro.","Eduque os filhos e netos na fé com o exemplo, não só com palavras.","Confie a sua família a Deus todos os dias, como Joaquim consagrou Maria."],
+  "oracao": "São Joaquim, pai de Nossa Senhora e avô de Jesus, vós que esperastes em Deus com paciência e fostes ouvido na vossa súplica, intercedei pela minha família. Alcançai-me a graça de confiar em Deus nas demoras da vida, de ser generoso com os pobres e de transmitir a fé aos meus filhos e netos com o exemplo. Abençoai os avós e os pais, e conduzi-nos todos a Jesus, vosso neto e nosso Salvador. Amém."
+ },
+ {
+  "citacao": "Ana, Ana, o Senhor ouviu a tua oração: conceberás e darás à luz, e falar-se-á da tua descendência por todo o mundo.",
+  "citacaoFonte": "Palavras do anjo a Ana no Protoevangelho de Tiago 4,1 (tradição antiga)",
+  "festa": "26 de julho (memória obrigatória, junto com São Joaquim)",
+  "id": "ana",
+  "nome": "Santa Ana",
+  "padroado": "Avós, mães, casais, famílias, a educação dos filhos e as mulheres que desejam ser mães",
+  "titulo": "Mãe de Nossa Senhora e avó de Jesus",
+  "gif": "assets/santos/gifs/Santa_Ana.gif",
+  "img": "assets/santos/imagens/Santa_Ana.png",
+  "historia": "Santa Ana é, segundo a antiga tradição da Igreja, a mãe da Virgem Maria e, portanto, avó de Jesus. Como acontece com Joaquim, o nome dela não aparece nos Evangelhos: chegou até nós por textos cristãos antigos fora da Bíblia, sobretudo o Protoevangelho de Tiago (século II), e pela devoção que cresceu a partir deles. A Igreja acolheu essa memória e a celebra com carinho, sem apresentar os detalhes do relato como história comprovada.\n\nSegundo a tradição, Ana e Joaquim chegaram à velhice sem filhos, e Ana chorava e rezava no jardim de casa pedindo a Deus essa graça. Um anjo lhe anunciou que seria mãe de uma filha bendita, e nasceu Maria. Ana a educou na oração e no conhecimento das Escrituras — a arte cristã costuma mostrar Santa Ana ensinando a menina Maria a ler. A festa dos dois, em 26 de julho, é memória obrigatória no calendário da Igreja; no Brasil é também o Dia dos Avós, e perto dela o Papa Francisco instituiu o Dia Mundial dos Avós e dos Idosos, no quarto domingo de julho.",
+  "dicas": ["Reze com perseverança: Ana não cansou de pedir, e Deus ouviu a sua oração.","Ensine a fé em casa: ela formou Maria na oração desde criança.","Acolha os netos e os mais novos com tempo e escuta, como uma avó de verdade.","Transforme a dor em oração, não em amargura.","Confie seus filhos a Deus: eles são dom dele antes de serem nossos."],
+  "oracao": "Santa Ana, mãe de Nossa Senhora e avó de Jesus, vós que ensinastes Maria a rezar e a amar a Deus, intercedei por mim e pela minha família. Alcançai-me um coração perseverante na oração, sabedoria para educar os filhos e netos na fé e consolo nas esperas da vida. Abençoai as mães, as avós e todas as mulheres que desejam ser mães, e conduzi-nos a Jesus. Amém."
  }
 ];
 
@@ -174,7 +202,16 @@ Ordene-lhe Deus, instantemente o pedimos;
 e vós, Príncipe da milícia celeste,
 pela virtude divina, precipitai no inferno a Satanás
 e a todos os espíritos malignos que andam pelo mundo
-para perder as almas. Amém.`}
+para perder as almas. Amém.`},
+ {id:'joaquim-ana',titulo:'Oração a São Joaquim e Santa Ana',texto:`São Joaquim e Santa Ana, pais de Nossa Senhora e avós de Jesus,
+vós que esperastes em Deus com paciência
+e educastes Maria na fé e na oração,
+intercedei pela minha família.
+Abençoai os avós, os pais e os filhos,
+guardai os nossos lares na paz e no amor,
+e ajudai-nos a transmitir a fé de geração em geração.
+Alcançai-nos a graça que vos pedimos
+e conduzi-nos sempre a Jesus, vosso neto e nosso Salvador. Amém.`}
 ];
 const MISTERIOS={
  'Gozosos (segunda e sábado)':['A Anunciação do Anjo a Maria','A Visitação de Maria a Santa Isabel','O Nascimento de Jesus em Belém','A Apresentação de Jesus no Templo','O Encontro de Jesus no Templo'],
@@ -187,7 +224,8 @@ const NOVENAS=[
  {id:'fatima',titulo:'Novena a Nossa Senhora de Fátima',texto:'Ó Nossa Senhora de Fátima, Rainha do Rosário, intercedei por mim junto a Jesus. Ensinai-me a rezar o Rosário todos os dias, a fazer penitência e a confiar no vosso Imaculado Coração, que por fim triunfará. Amém.'},
  {id:'socorro',titulo:'Novena a Nossa Senhora do Perpétuo Socorro',texto:'Ó Mãe do Perpétuo Socorro, rogai por nós, que recorremos a vós. Socorrei-me nas aflições e nas causas urgentes, e conduzi-me sempre ao vosso Filho Jesus. Amém.'},
  {id:'jose',titulo:'Novena a São José',texto:'Glorioso São José, esposo de Maria e pai adotivo de Jesus, protegei a minha família e o meu trabalho. Alcançai-me a graça que vos peço e uma santa morte assistida por Jesus e Maria. Amém.'},
- {id:'miguel',titulo:'Novena a São Miguel Arcanjo',texto:'São Miguel Arcanjo, príncipe da milícia celeste, defendei-me no combate espiritual e protegei-me de todo o mal. Quem como Deus? Ninguém como Deus. Amém.'}
+ {id:'miguel',titulo:'Novena a São Miguel Arcanjo',texto:'São Miguel Arcanjo, príncipe da milícia celeste, defendei-me no combate espiritual e protegei-me de todo o mal. Quem como Deus? Ninguém como Deus. Amém.'},
+ {id:'joaquim-ana',titulo:'Novena a São Joaquim e Santa Ana',texto:'São Joaquim e Santa Ana, pais de Nossa Senhora e avós de Jesus, durante nove dias confio a vós a minha família. Vós que esperastes em Deus e educastes Maria na fé, alcançai-me a graça que vos peço, abençoai os avós, os pais e os filhos, e ajudai-nos a viver unidos no amor de Deus. Amém.'}
 ];
 const LIVROS_AT=['Gênesis','Êxodo','Levítico','Números','Deuteronômio','Josué','Juízes','Rute','1 Samuel','2 Samuel','1 Reis','2 Reis','1 Crônicas','2 Crônicas','Esdras','Neemias','Tobias','Judite','Ester','1 Macabeus','2 Macabeus','Jó','Salmos','Provérbios','Eclesiastes','Cântico dos Cânticos','Sabedoria','Eclesiástico','Isaías','Jeremias','Lamentações','Baruc','Ezequiel','Daniel','Oseias','Joel','Amós','Abdias','Jonas','Miqueias','Naum','Habacuc','Sofonias','Ageu','Zacarias','Malaquias'];
 const LIVROS_NT=['Mateus','Marcos','Lucas','João','Atos dos Apóstolos','Romanos','1 Coríntios','2 Coríntios','Gálatas','Efésios','Filipenses','Colossenses','1 Tessalonicenses','2 Tessalonicenses','1 Timóteo','2 Timóteo','Tito','Filêmon','Hebreus','Tiago','1 Pedro','2 Pedro','1 João','2 João','3 João','Judas','Apocalipse'];

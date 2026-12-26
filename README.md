@@ -10,8 +10,8 @@ Aplicativo católico pessoal criado pelo **Caio** para acompanhar a vida de ora�
 
 ## ✨ Funcionalidades
 
-- **🕊️ Santos** — 11 santos com imagem e GIF próprios, história completa, citação, dia da festa, padroado e 5 dicas para uma vida santa:
-  Santo Agostinho, São Bento, São Rafael Arcanjo, São José, São Miguel Arcanjo, São Gabriel Arcanjo, Nossa Senhora de Fátima, Santa Joana d'Arc, São Tomás de Aquino, Nossa Senhora do Perpétuo Socorro e Nossa Senhora de Guadalupe.
+- **🕊️ Santos** — 13 santos com imagem e GIF próprios, história completa, citação, dia da festa, padroado e 5 dicas para uma vida santa:
+  Santo Agostinho, São Bento, São Rafael Arcanjo, São José, São Miguel Arcanjo, São Gabriel Arcanjo, Nossa Senhora de Fátima, Santa Joana d'Arc, São Tomás de Aquino, Nossa Senhora do Perpétuo Socorro, Nossa Senhora de Guadalupe, São Joaquim e Santa Ana.
 - **⭐ Escolha seu Santo** — o santo escolhido aparece com mais frequência no banner do dashboard, com sua frase em balão de fala.
 - **📖 Bíblia Ave-Maria completa** — os 73 livros, com marca-texto colorido nos versículos.
 - **🗓️ Plano de leitura** — questionário dos livros já lidos e plano dia a dia por livro.
@@ -42,7 +42,7 @@ Sanctus/
 ├── js/data.js           # santos, orações, mistérios, novenas, livros
 ├── README.md            # este arquivo
 ├── data/
-│   └── santos.json      # dados dos 11 santos (nome, festa, padroado, citação)
+│   └── santos.json      # dados dos 13 santos (nome, festa, padroado, citação)
 ├── docs/
 │   └── arquitetura.md   # funcionalidades, ações do servidor e modelo de dados
 └── assets/
@@ -72,7 +72,7 @@ No site, cada visitante tem os próprios dados (nome, streak, intenções, noven
 - Início com banner, santo do dia/escolhido e balão de fala, progresso e ofensiva (streak)
 - Descobrir: orações principais, Santo Rosário com os 20 mistérios e novenas de 9 dias
 - Bíblia: os 73 livros (o texto completo da tradução Ave-Maria não está incluído por direitos da tradução)
-- Igreja: liturgia do dia (API pública), os 11 santos com GIF/imagem e intenções de oração
+- Igreja: liturgia do dia (API pública), os 13 santos com GIF/imagem e intenções de oração
 - Escolha seu Santo e perfil (Eu) com tema Preto/Branco
 
 O aplicativo original continua rodando no Muse (espaço **Sanctus**), com diário espiritual, exame de consciência, plano de leitura e marca-texto na Bíblia.
